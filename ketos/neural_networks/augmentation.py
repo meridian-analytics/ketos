@@ -364,9 +364,11 @@ class BlurLayer(tf.keras.layers.Layer):
             The sigma of the Gaussian filter is computed as blur_factor * size,
             where size is the height/width of the image and blur_factor is sampled
             uniformly from the interval (0, max_blur).
+        min_blur: float
+            Minimum degree of blurring.
     """
 
-    def __init__(self, probability=0.1, max_blur=0.1, **kwargs):
+    def __init__(self, probability=0.1, max_blur=0.1, min_blur=1E-12, **kwargs):
         super().__init__(**kwargs)
 
         # Validation for probability and max_blur
@@ -375,9 +377,12 @@ class BlurLayer(tf.keras.layers.Layer):
             raise ValueError("Probability must be within [0, 1].")
         if not (0 < max_blur <= 1):
             raise ValueError("Max blur must be within (0, 1].")
+        if not (0 < min_blur <= max_blur):
+            raise ValueError("Max blur must be within (0, max_blur].")
 
         self.probability = probability
         self.max_blur = max_blur
+        self.min_blur = min_blur
         self.trainable = False
 
     def call(self, inputs, training=True):
@@ -404,7 +409,7 @@ class BlurLayer(tf.keras.layers.Layer):
             True
         """
         if training:
-            return blur(inputs, self.probability, self.max_blur)
+            return blur(inputs, self.probability, self.max_blur, self.min_blur)
         else:
             return inputs
 
@@ -413,6 +418,7 @@ def blur(
     spectrogram,
     probability=0.1,
     max_blur=0.005,
+    min_blur=1E-12,
 ):
     """Apply blurring to a batch of spectrograms using a 2D Gaussian filter.
 
@@ -427,7 +433,9 @@ def blur(
             Parameter controlling the degree of blurring, must be within (0,1].
             The sigma of the Gaussian filter is computed as blur_factor * size,
             where size is the height/width of the image and blur_factor is sampled
-            uniformly from the interval (0, max_blur).
+            uniformly from the interval (min_blur, max_blur).
+        min_blur: float
+            Minimum degree of blurring.
 
     Returns:
         tf.Tensor: The modified spectrogram batch, where a subset of samples has been blurred based on the
@@ -464,7 +472,7 @@ def blur(
     indices = np.random.choice(np.arange(batch_size), size=n_augm, replace=False)
 
     # randomly sample blur factor from 0 to max_blur
-    blur_factor = np.random.uniform(low=0, high=max_blur, size=2)
+    blur_factor = np.random.uniform(low=min_blur, high=max_blur, size=2)
 
     # Define sigma based on blur factor and spectrogram dimensions
     sigma = (blur_factor[0] * x.shape[1], blur_factor[1] * x.shape[2])
