@@ -8,8 +8,8 @@ detection and classification problems in underwater acoustics.
 Ketos is written in Python and utilizes a number of powerful software packages 
 including NumPy, HDF5, and Tensorflow.
 It is licensed under the `GNU GPLv3 license <https://www.gnu.org/licenses/>`_ and hence freely available for anyone to use and modify.
-The project is hosted on GitLab at 
-`https://git-dev.cs.dal.ca/meridian/ketos <https://git-dev.cs.dal.ca/meridian/ketos>`_ .
+The project is hosted on GitHub at 
+`github.com/meridian-analytics/ketos <https://github.com/meridian-analytics/ketos>`_ .
 
 Ketos was developed by the `MERIDIAN <http://meridian.cs.dal.ca/>`_ Data Analytics Team at the 
 `Institute for Big Data Analytics <https://bigdata.cs.dal.ca/>`_ at Dalhousie University. 
@@ -36,4 +36,4 @@ is also the origin of the scientific term for whales, cetacean.
 Developers
 ==========
 
-Bruno Padovese, Sadman Sakib, Fabio Frazao, Oliver Kirsebom
+Bruno Padovese, Fabio Frazao, Oliver Kirsebom
