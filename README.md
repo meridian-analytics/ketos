@@ -67,3 +67,12 @@ installer appropriate for your OS (Linux, macOS, Windows)
 ## Tutorials
 
 Work in progress ...
+
+
+## Developer Notes
+
+To upload a new version of ketos to the Python Package Index, do
+```
+python -m build
+python -m twine upload dist/ketos-X.Y.Z.tar.gz
+```
