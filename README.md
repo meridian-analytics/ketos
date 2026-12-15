@@ -6,9 +6,9 @@ detection and classification problems in underwater acoustics.
 
 Ketos is written in Python and uses a number of powerful software packages 
 including NumPy, HDF5, and Tensorflow. It is licensed under the [GNU GPLv3 licens](https://www.gnu.org/licenses/) 
-and hence freely available for anyone to use and modify. The project is hosted on GitLab at 
-[git-dev.cs.dal.ca/meridian/ketos](https://git-dev.cs.dal.ca/meridian/ketos). 
-For more information, please consult [Ketos' Documentation Page](https://docs.meridian.cs.dal.ca/ketos/).
+and hence freely available for anyone to use and modify. The project is hosted on GitHub at 
+[github.com/meridian-analytics/ketos](https://github.com/meridian-analytics/ketos). 
+For more information, please consult [Ketos' Documentation Pages](https://docs.meridian.cs.dal.ca/ketos/).
 
 Ketos was developed by the [MERIDIAN](http://meridian.cs.dal.ca/) Data Analytics Team at the 
 [Institute for Big Data Analytics](https://bigdata.cs.dal.ca/) at Dalhousie University. 
@@ -35,17 +35,17 @@ Ketos is available on the Python package index repository and the latest version
    pip install ketos
    ``` 
 
-Because Ketos uses TensorFlow as the deep learning framework, at this time it requires pip 20.0 or higher and python 3.6-3.9.
-
 Note that GPU support depends on CUDA-enabled graphic cards and the necessary drivers and libraries. 
 Refer to  https://www.tensorflow.org/install/gpu for further instructions.
 
 
 Depending on your operating system, you might have to install other dependencies (like hdf5lib).
-If you try the steps above and receive errors due to missing dependencies and don't want to install them yourself, you might find Anaconda helpful. 
+If you try the steps above and receive errors due to missing dependencies and don't want to 
+install them yourself, you might find Anaconda helpful. 
 
 Anaconda is freely available from [docs.anaconda.com/anaconda/install](https://docs.anaconda.com/anaconda/install/). 
-Make sure you get the appropriate Python version and make sure to pick the installer appropriate for your OS (Linux, macOS, Windows) 
+Make sure you get the appropriate Python version and make sure to pick the 
+installer appropriate for your OS (Linux, macOS, Windows) 
 
  1. Create and activate a new Anaconda environment:
     ```bash
@@ -64,6 +64,6 @@ Make sure you get the appropriate Python version and make sure to pick the insta
     pip install ketos
     ```
 
-## Jupyter notebook tutorials
+## Tutorials
 
-Go to [git-dev.cs.dal.ca/meridian/ketos-tutorials](https://git-dev.cs.dal.ca/meridian/ketos-tutorials)
+Work in progress ...
