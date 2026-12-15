@@ -1,0 +1,60 @@
+[project]
+name = "ketos"
+dynamic = ["version"]
+description = "Python package for deep-learning based acoustic detectors and classifiers"
+authors = [
+    { name = "Bruno Padovese", email = "bpadovese@gmail.com" },
+    { name = "Fabio Frazao", email = "fsfrazao@dal.ca" },
+    { name = "Oliver Kirsebom", email = "oliver.kirsebom@gmail.com" },
+]
+readme = "README.md"
+requires-python = ">=3.12,<=3.13"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+
+dependencies = [
+    "numpy > 2.4",
+    "tables",
+    "scipy",
+    "pandas",
+    "setuptools>=41.0.0",
+    "tensorflow>=2.21",
+    "keras >= 3.14",
+    "tf_keras == 2.21",
+    "scikit-learn",
+    "scikit-image",
+    "librosa",
+    "structlog",
+    "PyYAML",
+    "datetime_glob",
+    "matplotlib",
+    "tqdm",
+    "pint",
+    "psutil",
+    "soundfile>=0.13.0",
+    "version-parser",
+    "protobuf==7.34.1",
+]
+
+[tool.setuptools.packages.find]
+include = [
+    "ketos*",
+]
+
+[project.urls]
+Repository = "https://git-dev.cs.dal.ca/meridian/ketos"
+
+[tool.setuptools.dynamic]
+version = { attr = "ketos.__version__" }
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "build",
+]
+
+[project.scripts]
+ketos-run = "ketos.ketos_commands.ketos_run:main"
+ketos-metrics = "ketos.ketos_commands.ketos_metrics:main"
+ketos-train = "ketos.ketos_commands.ketos_train:main"
+ketos-create-db = "ketos.ketos_commands.ketos_create_db:main"
