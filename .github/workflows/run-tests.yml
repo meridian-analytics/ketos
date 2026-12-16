@@ -11,6 +11,9 @@ jobs:
       TF_NUM_INTEROP_THREADS: 1
       OMP_NUM_THREADS: 1
       
+      # also disable oneDNN optimizations:
+      TF_ENABLE_ONEDNN_OPTS: 0
+
     steps:
       - uses: actions/checkout@v4
       
