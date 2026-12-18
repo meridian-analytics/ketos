@@ -58,3 +58,8 @@ Jupyter Notebook tutorials and HTML documentation pages.
   3. Build the package: `python -m build`
   4. Publish the package to PyPi: `python -m twine upload dist/ketos-X.Y.Z.tar.gz`
   
+
+## Datasets & Models
+
+Datasets and models used in the Jupyter notebook tutorials are 
+stored on [Hugging Face](https://huggingface.co/meridian-ketos).
