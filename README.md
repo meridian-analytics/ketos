@@ -1,78 +1,60 @@
-# Welcome to Ketos, a deep learning package for underwater acoustics
+Welcome to `Ketos`, a deep learning package for underwater acoustics.
 
-Ketos provides an unified, high-level interface for working with acoustic data and deep neural networks. 
-Its main purpose is to support the development and distribution of deep learning models for solving 
-detection and classification problems in underwater acoustics.
 
-Ketos is written in Python and uses a number of powerful software packages 
-including NumPy, HDF5, and Tensorflow. It is licensed under the [GNU GPLv3 licens](https://www.gnu.org/licenses/) 
-and hence freely available for anyone to use and modify. The project is hosted on GitHub at 
-[github.com/meridian-analytics/ketos](https://github.com/meridian-analytics/ketos). 
-For more information, please consult [Ketos' Documentation Pages](https://docs.meridian.cs.dal.ca/ketos/).
+# Documentation
 
-Ketos was developed by the [MERIDIAN](http://meridian.cs.dal.ca/) Data Analytics Team at the 
+Full documentation including code examples and Jupyter Notebook tutorials
+can be found at [meridian-analytics.github.io/ketos](https://meridian-analytics.github.io/ketos).
+
+
+# Installation 
+
+```
+pip install ketos
+```
+
+
+# Support
+
+If you have any feedback for us, we would love to hear it. Please create an issue 
+on the `Ketos GitHub repository <https://github.com/meridian-analytics/ketos>`_.
+
+
+# Authors
+
+Bruno Padovese, Fabio Frazao, Oliver Kirsebom
+
+
+# Acknowledgements
+
+Ketos was developed by the [MERIDIAN](http://meridian.cs.dal.ca/) data analytics team at the 
 [Institute for Big Data Analytics](https://bigdata.cs.dal.ca/) at Dalhousie University. 
 We are greatful to Amalis Riera and Francis Juanes at the University of Victoria, 
 Kim Davies and Chris Taggart at Dalhousie University, and Kristen Kanes at Ocean Networks Canada 
-for providing us with annotated acoustic data sets, which played a key role in the development work.
-The first version of Ketos was released in April 2019. 
-
-The intended users of Ketos are primarily researchers and data scientists working with (underwater) acoustics data. 
-While Ketos comes with complete documentation and comprehensive step-by-step tutorials, some familiarity with 
-Python and especially the NumPy package would be beneficial. A basic understanding of 
-the fundamentals of machine learning and neural networks would also be an advantage.
-
-The name Ketos was chosen to highlight the package's main intended application, underwater acoustics.
-In Ancient Greek, the word ketos denotes a large fish, whale, shark, or sea monster. The word ketos 
-is also the origin of the scientific term for whales, cetacean.
+for providing us with annotated acoustic data sets, which played a key role in the early phases 
+of development. The first version of Ketos was released in April 2019. 
 
 
-## Installation
+# License
 
-Ketos is available on the Python package index repository and the latest version can be installed with pip:
-
-   ```bash 
-   pip install ketos
-   ``` 
-
-Note that GPU support depends on CUDA-enabled graphic cards and the necessary drivers and libraries. 
-Refer to  https://www.tensorflow.org/install/gpu for further instructions.
+[GNU GPLv3 license](https://www.gnu.org/licenses/) 
 
 
-Depending on your operating system, you might have to install other dependencies (like hdf5lib).
-If you try the steps above and receive errors due to missing dependencies and don't want to 
-install them yourself, you might find Anaconda helpful. 
+# Project status
 
-Anaconda is freely available from [docs.anaconda.com/anaconda/install](https://docs.anaconda.com/anaconda/install/). 
-Make sure you get the appropriate Python version and make sure to pick the 
-installer appropriate for your OS (Linux, macOS, Windows) 
-
- 1. Create and activate a new Anaconda environment:
-    ```bash
-    conda create --name ketos_env
-    conda activate ketos_env
-    ```
-
- 2. Install the pip package manager and Jupyter Notebook:
-    ```bash
-    conda install pip
-    conda install jupyter #if you want to run the executable jupyter notebooks in the tutorials 
-    ```
-
- 3. Install the latest version of Ketos:
-    ```bash
-    pip install ketos
-    ```
-
-## Tutorials
-
-Work in progress ...
+Version 3 of Ketos was released in December 2026 as a beta version. 
+We expect to have a stable version out by March 2027, including updated 
+Jupyter Notebook tutorials and HTML documentation pages.
 
 
-## Developer Notes
+# Developer Notes
 
-To upload a new version of ketos to the Python Package Index, do
-```
-python -m build
-python -m twine upload dist/ketos-X.Y.Z.tar.gz
-```
+## New Releases
+
+  1. On the main branch, increment the package version in [ketos/__init__.py](ketos/__init__.py)
+  2. Update the [changelog](docs/source/versions/changelog.rst)
+  3. Push the changes: `git push origin main`
+  4. Tag the release with the version number: `git tag vX.Y.Z`
+  3. Build the package: `python -m build`
+  4. Publish the package to PyPi: `python -m twine upload dist/ketos-X.Y.Z.tar.gz`
+  

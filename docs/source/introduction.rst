@@ -1,17 +1,25 @@
-Introduction
-============
+Welcome to `Ketos`, a deep learning package for underwater acoustics.
 
-Ketos provides a unified, high-level interface for working with acoustic data and deep neural networks. 
-Its main purpose is to support the development of deep learning models for solving 
-detection and classification problems in underwater acoustics.
+
+.. caution::
+    Version 3 of Ketos was released in December 2026 as a beta version. 
+    We expect to have a stable version out by March 2027, including updated 
+    Jupyter notebook tutorials and HTML documentation pages.
+
+
+Briefly about Ketos
+=====================
+
+Ketos provides a unified, high-level interface for working with acoustic data and 
+deep neural networks. Its main purpose is to support the development of deep learning 
+models for detecting and classifying underwater sounds.
 
 Ketos is written in Python and utilizes a number of powerful software packages 
-including NumPy, HDF5, and Tensorflow.
-It is licensed under the `GNU GPLv3 license <https://www.gnu.org/licenses/>`_ and hence freely available for anyone to use and modify.
-The project is hosted on GitHub at 
-`github.com/meridian-analytics/ketos <https://github.com/meridian-analytics/ketos>`_ .
+including NumPy, HDF5, and Tensorflow. It is licensed under the `GNU GPLv3 license <https://www.gnu.org/licenses/>`_ 
+and hence freely available for anyone to use and modify. The project is hosted on 
+GitHub at `github.com/meridian-analytics/ketos <https://github.com/meridian-analytics/ketos>`_ .
 
-Ketos was developed by the `MERIDIAN <http://meridian.cs.dal.ca/>`_ Data Analytics Team at the 
+Ketos was developed by the `MERIDIAN <http://meridian.cs.dal.ca/>`_ data analytics team at the 
 `Institute for Big Data Analytics <https://bigdata.cs.dal.ca/>`_ at Dalhousie University. 
 We are greatful to Amalis Riera and Francis Juanes at the University of Victoria, 
 Kim Davies and Chris Taggart at Dalhousie University, and Kristen Kanes at Ocean Networks Canada 
@@ -33,7 +41,61 @@ In Ancient Greek, the word ketos denotes a large fish, whale, shark, or sea mons
 is also the origin of the scientific term for whales, cetacean.
 
 
+
+Usage
+=====
+
+There are two ways to use Ketos:
+
+ 1. Write your own Python scripts using the Ketos application programming interface (API)
+ 2. Use the suite of Ketos command-line-interface (CLI) applications
+
+
+Ketos CLI
+=========
+
+Work in progress ...
+
+
+Ketos API
+=========
+
+Getting Started
+---------------
+
+To familiarize yourself with the Ketos Python API we encourage you to 
+explore the Jupyter notebooks :ref:`tutorials_page`.
+
+
+Code Examples
+-------------
+
+Work in progress ...
+
+
+
+License
+=======
+
+Ketos is licensed under the `GNU GPLv3 license <https://www.gnu.org/licenses/>`_ 
+and hence freely available for anyone to use and modify.
+
+
+Acknowledgements
+================
+
+Ketos was developed by the `MERIDIAN <http://meridian.cs.dal.ca/>`_ Data Analytics Team at the 
+`Institute for Big Data Analytics <https://bigdata.cs.dal.ca/>`_ at Dalhousie University. 
+We are greatful to Amalis Riera and Francis Juanes at the University of Victoria, 
+Kim Davies and Chris Taggart at Dalhousie University, and Kristen Kanes at Ocean Networks Canada 
+for providing us with annotated acoustic data sets, which played a key role in the early phases 
+of the project. The first version of Ketos was released in April 2019. 
+
+
 Developers
 ==========
 
 Bruno Padovese, Fabio Frazao, Oliver Kirsebom
+
+
+
