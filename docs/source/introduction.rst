@@ -17,7 +17,7 @@ models for detecting and classifying underwater sounds.
 Ketos is written in Python and utilizes a number of powerful software packages 
 including NumPy, HDF5, and Tensorflow. It is licensed under the `GNU GPLv3 license <https://www.gnu.org/licenses/>`_ 
 and hence freely available for anyone to use and modify. The project is hosted on 
-GitHub at `github.com/meridian-analytics/ketos <https://github.com/meridian-analytics/ketos>`_ .
+GitHub at `github.com/meridian-analytics/ketos <https://github.com/meridian-analytics/ketos>`_.
 
 Ketos was developed by the `MERIDIAN <http://meridian.cs.dal.ca/>`_ data analytics team at the 
 `Institute for Big Data Analytics <https://bigdata.cs.dal.ca/>`_ at Dalhousie University. 
