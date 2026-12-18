@@ -17,7 +17,6 @@ dependencies = [
     "tables",
     "scipy",
     "pandas",
-    "setuptools>=41.0.0",
     "tensorflow>=2.21",
     "keras >= 3.14",
     "tf_keras == 2.21",
@@ -58,3 +57,7 @@ ketos-run = "ketos.ketos_commands.ketos_run:main"
 ketos-metrics = "ketos.ketos_commands.ketos_metrics:main"
 ketos-train = "ketos.ketos_commands.ketos_train:main"
 ketos-create-db = "ketos.ketos_commands.ketos_create_db:main"
+
+[build-system]
+requires = ["setuptools>=41.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
