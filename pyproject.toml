@@ -35,6 +35,12 @@ dependencies = [
     "protobuf==7.34.1",
 ]
 
+[project.optional-dependencies]
+tutorials = [
+    "jupyter",
+    "huggingface-hub",
+]
+
 [tool.setuptools.packages.find]
 include = [
     "ketos*",
